@@ -1,0 +1,11 @@
+# Dependencies of the federated containers (torch is installed separately
+# from the CUDA index in the Dockerfile). Versions match requirements.txt.
+flwr==1.42.0
+opacus==1.6.0
+numpy==2.5.4
+pandas==3.1.2
+scikit-learn==1.9.1
+pillow==13.0.0
+tqdm==4.70.1
+pydantic-settings==2.16.2
+python-dotenv==1.2.4
